@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오 | Your Name</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">안녕하세요,<br>최준서입니다</h1>
+            <p class="hero-subtitle">창의적이고 사용자 중심의 웹 솔루션을 만듭니다</p>
+            <a href="#projects" class="cta-button">프로젝트 보기</a>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- 하늘 -->
+                    <rect width="500" height="250" fill="url(#skyGradient)"/>
+                    <defs>
+                        <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- 태양 -->
+                    <circle cx="400" cy="80" r="50" fill="#FFD700"/>
+                    <circle cx="400" cy="80" r="45" fill="#FFA500" opacity="0.3"/>
+                    
+                    <!-- 구름 -->
+                    <ellipse cx="100" cy="100" rx="40" ry="25" fill="white" opacity="0.9"/>
+                    <ellipse cx="120" cy="100" rx="35" ry="30" fill="white" opacity="0.9"/>
+                    <ellipse cx="140" cy="100" rx="30" ry="25" fill="white" opacity="0.9"/>
+                    
+                    <ellipse cx="250" cy="120" rx="35" ry="20" fill="white" opacity="0.8"/>
+                    <ellipse cx="270" cy="120" rx="30" ry="25" fill="white" opacity="0.8"/>
+                    <ellipse cx="290" cy="120" rx="25" ry="20" fill="white" opacity="0.8"/>
+                    
+                    <!-- 바다 -->
+                    <rect y="250" width="500" height="150" fill="url(#oceanGradient)"/>
+                    <defs>
+                        <linearGradient id="oceanGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2E5C8A;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- 파도 -->
+                    <path d="M 0 280 Q 50 260 100 280 T 200 280 T 300 280 T 400 280 T 500 280" 
+                          stroke="#5BA3E8" stroke-width="3" fill="none" opacity="0.6"/>
+                    <path d="M 0 300 Q 60 280 120 300 T 240 300 T 360 300 T 500 300" 
+                          stroke="#5BA3E8" stroke-width="3" fill="none" opacity="0.5"/>
+                    <path d="M 0 320 Q 70 300 140 320 T 280 320 T 500 320" 
+                          stroke="#5BA3E8" stroke-width="3" fill="none" opacity="0.4"/>
+                    
+                    <!-- 해변 -->
+                    <rect y="350" width="500" height="50" fill="#F4A460"/>
+                    <rect y="360" width="500" height="40" fill="#DEB887"/>
+                    
+                    <!-- 야자수 -->
+                    <rect x="80" y="200" width="8" height="150" fill="#8B4513"/>
+                    <path d="M 84 200 Q 60 180 50 200 Q 60 190 70 200 Q 60 210 50 230 Q 60 220 70 230" 
+                          fill="#228B22" opacity="0.8"/>
+                    <path d="M 84 200 Q 100 180 110 200 Q 100 190 90 200 Q 100 210 110 230 Q 100 220 90 230" 
+                          fill="#228B22" opacity="0.8"/>
+                    <path d="M 84 220 Q 70 200 60 220 Q 70 210 80 220 Q 70 230 60 250 Q 70 240 80 250" 
+                          fill="#228B22" opacity="0.8"/>
+                    <path d="M 84 220 Q 100 200 110 220 Q 100 210 90 220 Q 100 230 110 250 Q 100 240 90 250" 
+                          fill="#228B22" opacity="0.8"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">프로젝트</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#8b5cf6" opacity="0.1"/>
+                                <rect x="50" y="50" width="200" height="100" fill="#8b5cf6" opacity="0.3"/>
+                                <circle cx="150" cy="100" r="30" fill="#8b5cf6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">프로젝트 1</h3>
+                        <p class="project-description">모던한 UI/UX를 적용한 웹 애플리케이션입니다. 반응형 디자인과 최신 기술 스택을 활용했습니다.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#ec4899" opacity="0.1"/>
+                                <polygon points="150,50 250,150 50,150" fill="#ec4899" opacity="0.3"/>
+                                <circle cx="150" cy="120" r="25" fill="#ec4899"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">프로젝트 2</h3>
+                        <p class="project-description">사용자 경험을 중시한 인터랙티브 웹사이트입니다. 애니메이션과 부드러운 전환 효과를 구현했습니다.</p>
+                        <div class="project-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#10b981" opacity="0.1"/>
+                                <rect x="75" y="50" width="150" height="100" rx="10" fill="#10b981" opacity="0.3"/>
+                                <circle cx="150" cy="100" r="35" fill="#10b981"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">프로젝트 3</h3>
+                        <p class="project-description">성능 최적화와 접근성을 고려한 웹 플랫폼입니다. 빠른 로딩 속도와 직관적인 네비게이션을 제공합니다.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">연락하기</h2>
+            <p class="section-subtitle">프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요.</p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">이름</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">메시지</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">메시지 보내기</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
